@@ -18,6 +18,7 @@ Berries, starting with strawberries, are the first use case, but any crop is on 
 | Folder | What it holds |
 |---|---|
 | `visits/` | Prep packs and notes from farm visits |
+| `strategy/` | Strategy notes, starting with [step-change science for berries](strategy/step-change-science.md) |
 
 More folders (research, best practice, designs, business model) will follow as the work grows.
 
